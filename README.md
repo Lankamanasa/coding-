@@ -1,2 +1,2 @@
 # coding-
-programming languages like JS, Python
+programming languages like JS, Python language
